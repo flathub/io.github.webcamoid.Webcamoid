@@ -23,9 +23,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/webcamoid/webcamoid.git
-        tag: 9.4.0
-        commit: b6e2c6505054fec208582ff5b236e29efa5e2c24
+        tag: 10.0.0
+        commit: ef658a206d3b69e29e62edf6bbede9ef4acb8934
         disable-submodules: true
-      - type: patch
-        paths:
-          - fix-premature-end-of-document.patch
